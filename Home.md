@@ -39,3 +39,13 @@ Modify system prompts in main.py
 Swap out the model or endpoint using config.py
 
 This makes o3-mini-agent-advanced ideal for experimenting with prompt engineering, multi-tool agents, or controlled API interactions.
+
+# ✅ Use Cases
+Customer service bots with short-term memory
+
+Internal tools with context-aware automation
+
+Learning how to build LLM apps from scratch
+
+Benchmarking against other agent patterns
+
