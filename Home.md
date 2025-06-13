@@ -1,0 +1,2 @@
+# 🤖 Welcome to the o3-mini-agent-advanced Wiki
+This wiki provides detailed documentation for the o3-mini-agent-advanced repository—a lightweight, extensible AI agent built with Python, OpenAI's API, and Pydantic. It expands on the foundational o3-mini-agent-starter template, introducing memory handling, modular design, and advanced control logic for more strategic agent development.
