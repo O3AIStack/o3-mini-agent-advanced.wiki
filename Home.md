@@ -50,4 +50,4 @@ Learning how to build LLM apps from scratch
 Benchmarking against other agent patterns
 
 # 📚 Learn More
-Read our companion article: [🔗 [Introducing the O3 Mini Agent Advanced Starter: Build Smarter Workflows with Session Memory and Multi-Step Reasoning](https://managedhostinghub.wordpress.com/wp-admin/post.php?post=1159&action=edit)](https://o3aistack.com/2025/05/26/introducing-the-o3-mini-agent-advanced-starter-build-smarter-workflows-with-session-memory-and-multi-step-reasoning/)
+Read our companion article: [🔗 [Introducing the O3 Mini Agent Advanced Starter: Build Smarter Workflows with Session Memory and Multi-Step Reasoning](https://o3aistack.com/2025/05/26/introducing-the-o3-mini-agent-advanced-starter-build-smarter-workflows-with-session-memory-and-multi-step-reasoning/)]
